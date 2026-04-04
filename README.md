@@ -8,8 +8,8 @@ This project implements a **Deep Learning model** to predict house prices using 
 
 * **Data Preprocessing:** Includes missing value checks, categorical encoding, and feature scaling using `StandardScaler`.
 * **Exploratory Data Analysis (EDA):** Detailed feature correlation analysis using `Seaborn` heatmaps.
-* **Architecture:** 3-layer MLP (**128 -> 64 -> 32**) with **Batch Normalization**, **LeakyReLU** activation, and **Dropout** for better generalization.
-* **Optimization:** Trained using **SGD with Momentum** and automated hyperparameter tuning.
+* **Architecture:** 3-layer MLP (**128 -> 64 -> 32**), **LeakyReLU** activation.
+* **Optimization:** Trained using **SGD** and automated hyperparameter tuning.
 * **Evaluation:** Performance is strictly tracked via **RMSE** and **R² Score**.
 
 ---
@@ -53,7 +53,7 @@ Open `nn.ipynb` in **Jupyter Notebook** or **Google Colab** and run all cells to
 
 The neural network consists of:
 1.  **Input Layer:** Matches the number of features after preprocessing.
-2.  **Hidden Layer 1:** 128 units + Batch Normalization + LeakyReLU.
+2.  **Hidden Layer 1:** 128 units + LeakyReLU.
 3.  **Hidden Layer 2:** 64 units + LeakyReLU.
 4.  **Hidden Layer 3:** 32 units + LeakyReLU.
 5.  **Output Layer:** 1 unit (Linear) for price prediction.
